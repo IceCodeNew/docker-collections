@@ -1,6 +1,6 @@
 # syntax=mirror.gcr.io/docker/dockerfile:1.27.1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 
-FROM mirror.gcr.io/bitnami/minideb:latest@sha256:10083f5af2181b66769b6c1de58f342609fbebe7e52b2890b8a3dc67d69e9279
+FROM mirror.gcr.io/bitnami/minideb:latest@sha256:7e848f492317d5ff4344b25dc2cb46f3e211460f2bc56ad59553fbe8bd5300d2
 # refer to: https://github.com/GoogleContainerTools/distroless/blob/f9a9ff8921bda8fda2276853804e36d2ac988b16/python3/BUILD
 RUN install_packages \
         ca-certificates catatonit \
