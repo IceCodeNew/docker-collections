@@ -71,7 +71,7 @@ jobs:
         run: |
           echo 'hash=${{ hashFiles('collection/Stronghold-Protocol/asset_cache.py', 'upstream/package-lock.json', 'upstream/tools/fetch-assets.mjs', 'upstream/tools/assets/**', 'upstream/shared/constants.js', 'upstream/shared/versions.js', 'upstream/data/*.json', 'upstream/data/versions/**', 'upstream/docs/research/03-operators.json', 'upstream/docs/research/05-enemies.json', 'upstream/docs/research/05-maps.json', 'upstream/docs/research/07-assets.json') }}' >> "$GITHUB_OUTPUT"
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26.x'
           check-latest: true
