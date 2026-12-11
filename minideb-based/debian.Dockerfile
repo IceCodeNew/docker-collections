@@ -1,6 +1,6 @@
 # syntax=mirror.gcr.io/docker/dockerfile:1.27.1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 
-FROM mirror.gcr.io/bitnami/minideb:latest@sha256:7e848f492317d5ff4344b25dc2cb46f3e211460f2bc56ad59553fbe8bd5300d2 AS debian-base
+FROM mirror.gcr.io/bitnami/minideb:latest@sha256:a949fb0f290b149ee720aac6fff15ef43283adb64f9ef43f4eeb433a14fe3779 AS debian-base
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
