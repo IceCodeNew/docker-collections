@@ -1,6 +1,6 @@
 # syntax=mirror.gcr.io/docker/dockerfile:1.27.1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 
-FROM cgr.dev/chainguard/curl:latest-dev@sha256:71e2daeee9010012ecabb85404c8ee6d864f2df0deb26c8b07bba4398e0a9b93 AS assets
+FROM cgr.dev/chainguard/curl:latest-dev@sha256:3ec956661223536117f82c67a30ff7b61fcb8ff39ad3a91fad572cf5be6e4371 AS assets
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 WORKDIR /emptydir/
 RUN curl -fsSLR --retry 5 --retry-delay 10 --retry-max-time 60 \
