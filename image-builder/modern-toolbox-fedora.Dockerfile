@@ -1,6 +1,6 @@
 # syntax=mirror.gcr.io/docker/dockerfile:1.27.1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 
-FROM quay.io/fedora/fedora-minimal:latest@sha256:149237979e42ed82bc6f8b1cfe416cb6cf5829d6fc8800c6b0c3247566a45779 AS base
+FROM quay.io/fedora/fedora-minimal:latest@sha256:3d337276077d8003fbdd684af088259a4bd09621b624cd7f18fde22805b4eac1 AS base
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # RUN dnf install -y --setopt=install_weak_deps=False --repo=fedora --repo=updates 'dnf-command(download)' \
