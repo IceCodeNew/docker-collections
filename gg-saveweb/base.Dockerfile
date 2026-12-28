@@ -14,7 +14,7 @@ RUN cp -a /usr/lib/libmimalloc-secure.so* \
           /emptydir/usr/lib/
 
 
-FROM cgr.dev/chainguard/bash:latest@sha256:e6d88f397bcabf56bfac5c0a1b71620cf1458e930a4ba6e9767893da175319a2 AS bash
+FROM cgr.dev/chainguard/bash:latest@sha256:e20393b4c27bddbb1dbae14b2270b15549a815a2cf2eb75f39d6ae671228002e AS bash
 FROM mirror.gcr.io/icecodexi/gg:latest@sha256:c1c047f27110be76d0fae66f19c006dcd3efcd018b026770a060aa062ef1ee43            AS gg
 FROM mirror.gcr.io/icecodexi/bash-toybox:latest@sha256:e9328168e7241e8d362094b9246d1843f901ff0106b6b7c8df42c54c7f2c9573
 RUN    /usr/bin/toybox ln -sf \
