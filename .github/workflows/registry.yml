@@ -16,7 +16,7 @@ on:
 env:
   REGISTRY_IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/registry
   # renovate: datasource=docker packageName=library/registry versioning=docker
-  REGISTRY_VERSION: 3.1.4
+  REGISTRY_VERSION: 3.1.5
 
 jobs:
   build-registry-base:
@@ -33,7 +33,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Install apko
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           cache: true
           mise_toml: |
